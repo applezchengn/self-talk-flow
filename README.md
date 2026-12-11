@@ -6,7 +6,7 @@
 
 ## 在线体验
 
-[打开回响](https://applezchengn.github.io/talk-flow/) · [使用说明](#从这里开始) · [参与贡献](CONTRIBUTING.md) · [MIT 许可证](LICENSE)
+[打开回响](https://applezchengn.github.io/self-talk-flow/) · [使用说明](#从这里开始) · [参与贡献](CONTRIBUTING.md) · [MIT 许可证](LICENSE)
 
 ## 从这里开始
 
