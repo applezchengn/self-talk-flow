@@ -98,3 +98,36 @@
 .next-card>.button,.primary,.button.danger{color:var(--on-teal)}
 .next-card>.button:hover,.primary:hover:not(:disabled){background:var(--deep)}
 input::placeholder,textarea::placeholder,.detail-input::placeholder{color:#4d605b;opacity:1}
+
+/* GitHub opens only on request. Keep the practice page in its own tab. */
+.intro-actions,.repo-star,.star-note{display:flex;align-items:center}
+.intro-actions{gap:14px}
+.repo-star{display:inline-flex;justify-content:center;flex-shrink:0;gap:6px;min-height:36px;padding:6px 12px;border:1px solid var(--edge);border-radius:24px;background:var(--surface);color:var(--deep);font-size:12px;font-weight:600;line-height:1.4;white-space:nowrap;text-decoration:none;transition:background .18s,border-color .18s}
+.repo-star .icon{width:16px;height:16px;color:#805c22}
+.repo-star:hover,.repo-star:focus-visible{background:var(--inset);border-color:var(--teal)}
+.repo-star:hover .icon,.repo-star:focus-visible .icon{fill:#d6b66e}
+.repo-star:focus-visible{outline:2px solid var(--deep);outline-offset:3px}
+.star-note{justify-content:space-between;gap:15px;flex-wrap:wrap;padding-top:22px;margin-top:32px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+@media(max-width:1080px){.top-actions .star-detail{display:none}}
+@media(max-width:760px){
+  /* Keep the decorative orbit from extending the mobile scroll area. */
+  .onboarding{overflow-x:clip}
+}
+@media(max-width:680px){
+  .intro-actions,.top-actions{gap:7px}
+  .intro-actions .star-detail{display:none}
+  .repo-star{padding:6px 9px;min-height:36px;gap:4px}
+  .onboard-header,.topbar{gap:8px;padding-inline:14px}
+  .star-note{justify-content:center;text-align:center}
+}
+@media(max-width:460px){
+  .topbar .breadcrumb{display:none}
+  .topbar .top-date{display:none}
+  .onboard-header .brand{gap:6px}
+  .onboard-header .connection{padding:6px 8px}
+}
+@media(max-width:365px){
+  .onboard-header .logo-type>span,.onboard-header .connection>.icon{display:none}
+  .onboard-header .logo-type{font-size:19px}
+  .onboard-header{padding-inline:10px}
+}

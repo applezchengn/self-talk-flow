@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="274" viewBox="0 0 1200 274" role="img" aria-labelledby="title desc">
+  <title id="title">回响 · Talk Flow</title>
+  <desc id="desc">A voice at the center of four orbits. Self-discovery, conversation and reflection.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#142f31"/><stop offset=".64" stop-color="#214a47"/><stop offset="1" stop-color="#325d56"/></linearGradient>
+    <radialGradient id="globe" cx=".31" cy=".22" r=".81"><stop stop-color="#e3efdc"/><stop offset=".47" stop-color="#accdbc"/><stop offset=".86" stop-color="#699d90"/><stop offset="1" stop-color="#49786f"/></radialGradient>
+    <radialGradient id="mist"><stop stop-color="#aad5b7" stop-opacity=".37"/><stop offset="1" stop-color="#8ac6bb" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#c2dfce" opacity=".18"/></pattern>
+    <clipPath id="box"><rect width="1200" height="274" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#box)">
+    <rect width="1200" height="274" fill="url(#bg)"/>
+    <rect x="552" width="648" height="274" fill="url(#grid)"/>
+    <ellipse cx="913" cy="137" rx="327" ry="283" fill="url(#mist)"/>
+    <g transform="translate(912 137)">
+      <g fill="none" stroke="#c6e9d5" stroke-width="1.35">
+        <ellipse rx="252" ry="76" transform="rotate(-16)" opacity=".72"/>
+        <ellipse rx="227" ry="85" transform="rotate(21)" opacity=".42"/>
+        <ellipse rx="165" ry="105" transform="rotate(-39)" stroke-dasharray="4 6" opacity=".7"/>
+        <circle r="106" opacity=".19"/>
+      </g>
+      <circle r="90" fill="#b8dcc6" opacity=".09"/><circle r="76" fill="url(#globe)"/>
+      <g stroke="#244b46" stroke-width="7" stroke-linecap="round"><path d="M-28-10V10M-14-23V23M0-35V35M14-19V19M28-8V8"/></g>
+      <circle cx="-237" cy="82" r="6" fill="#ebd7a0"/><circle cx="211" cy="-98" r="5" fill="#cbe3d4"/>
+      <circle cx="211" cy="83" r="7" fill="#d6e4db"/><circle cx="-164" cy="-110" r="4" fill="#aacfc7"/>
+    </g>
+    <g transform="translate(92 64)" stroke="#c7e1d4" fill="none" stroke-width="3.2">
+      <ellipse rx="30" ry="12" transform="rotate(-35)"/><ellipse rx="30" ry="12" transform="rotate(35)"/><circle r="3.5" fill="#c7e1d4"/>
+    </g>
+    <g font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif">
+      <text x="144" y="71" font-size="18" letter-spacing="4.5" fill="#b9d6c9">YOUR SECOND SELF</text>
+      <text x="61" y="167" font-weight="bold" font-size="78" fill="#f2f3e8">回响<tspan dx="25" font-family="Georgia, serif" font-weight="normal" font-style="italic" font-size="77">Talk Flow</tspan></text>
+      <text x="66" y="224" font-size="24" letter-spacing="1.2" fill="#d2e6dc">Find your voice, one conversation at a time.</text>
+    </g>
+  </g>
+</svg>

@@ -114,3 +114,24 @@ test('encrypted settings are bound to the provider and transport and never conta
   await assert.rejects(a.run("unsealConnection({...fixtureVault,provider:'openai'})"));
   await assert.rejects(a.run("unsealConnection({...fixtureVault,direct:false})"));
 });
+
+test('Star links open the public project without submitting practice data',async()=>{
+  const a=await application();
+  const check=(count)=>{
+    const links=a.nodes.get('app').innerHTML.match(/<a class="repo-star" [^>]+>/g)||[];
+    assert.equal(links.length,count);
+    for(const link of links){
+      assert.ok(link.includes('href="https://github.com/applezchengn/self-talk-flow"'));
+      assert.ok(link.includes('target="_blank" rel="noopener noreferrer"'));
+      assert.match(link,/aria-label="[^"]*GitHub[^"]*Star/);
+    }
+  };
+  check(1);
+  a.finishOnboarding();
+  check(1);
+  await a.run('startTopic(state.topics[0].id)');
+  await a.answer('我用一个具体的例子说明原因。');
+  check(1);
+  await a.run('finishChat()');
+  check(2);
+});
